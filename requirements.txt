@@ -1,0 +1,10 @@
+customtkinter
+Pillow
+SQLAlchemy
+bcrypt
+rapidfuzz
+matplotlib
+# для XAMPP / MySQL (нужно только если переходите на MySQL):
+# pymysql
+# для сборки EXE:
+# pyinstaller

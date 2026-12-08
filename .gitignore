@@ -1,0 +1,22 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- сборка EXE ---
+dist/
+build/
+*.spec
+
+# --- личные данные: в интернет НЕ выкладываем ---
+findit.db
+findit_old_backup.db
+findit_error.log
+data/settings.json
+
+# фото пользователей (в т.ч. студенческие билеты) — не выкладываем,
+# но пустые папки (.gitkeep) оставляем, чтобы структура проекта сохранилась
+uploads/**
+!uploads/**/
+!uploads/**/.gitkeep
